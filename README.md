@@ -1,2 +1,22 @@
 # -AIOps-NetHealer-Agent
-An AI-driven automated network monitoring and self-healing agent system.
+
+这是一个基于大语言模型（LLM）驱动的智能网络与系统自愈 Agent 系统，旨在解决复杂运维环境下的网络故障自动化修复问题。
+
+## 🌟 项目亮点
+- **多 Agent 协作**：包含监控、诊断、执行三个核心 Agent，实现故障处理闭环。
+- **长链推理（CoT）**：利用 LLM 对系统日志进行深度分析，而非简单的规则匹配。
+- **自动化自愈**：自动生成并执行修复脚本（如重置网卡、清理缓存等）。
+
+## 🛠 架构设计
+1. **Monitor Agent**: 负责实时侦测网络状态（丢包率、延迟等）。
+2. **Reasoner Agent**: 调用 Xiaomi MiMo API 处理异常日志，推理故障根因。
+3. **Action Agent**: 在受控环境下执行修复方案并验证结果。
+
+## 📅 开发计划
+- [x] 项目基础架构搭建
+- [x] 核心分析逻辑编写
+- [ ] 集成 Xiaomi MiMo 大模型接口 (待 Token 额度下发后开始)
+- [ ] 自动化运维看板开发
+
+## 📄 许可证
+本项目采用 MIT 许可证。
